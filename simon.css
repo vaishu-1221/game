@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+     height: 100vh;
+ background-color:whitesmoke;
+  
+}
+.head_div{
+    text-align: center;
+    background-color: gray;
+    height: 10vh;
+    padding: 1rem;
+}
+.game_box{
+    max-width: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem;
+   
+   
+
+}
+.game_box div{
+    height: 6rem;
+    width: 6rem;
+    border: 1px solid black;
+    border-radius: 0.3rem;
+    box-shadow: 10px 5px 40px rgb(157, 155, 155);
+
+}
+.game_container{
+   padding: 3rem 0 2rem 0;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 3rem;
+}
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+#green{
+    background-color: green;
+}
+#yellow{
+    background-color: yellow;
+}
+#score{
+    
+    border-radius: 0.6rem;
+    padding: 0.5rem;
+    font-size: 2rem;
+    
+    color: grey;
+    animation: popup 1s ease-in-out,glow 1s alternate infinite;
+}
+@keyframes popup {
+    0%{
+        opacity: 0;
+        transform: scale(0);
+    }
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes glow{
+    0%{
+         text-shadow: 0 0 5px #fff, 0 0 10px gray;
+    }
+    100%{
+        text-shadow: 0 0 15px gray, 0 0 25px gray;
+    }
+}
+#start{
+      padding: 1rem;
+    background-color: black;
+    color: aliceblue;
+    font-weight: 300;
+    border-radius: 10px;
+}
+.heading{
+    color: white;
+}
+#reset{
+    background-color: grey;
+    padding: 5px;
+    color: #fff;
+}
