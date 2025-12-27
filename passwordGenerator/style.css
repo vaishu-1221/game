@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Title */
+.Name h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Card */
+.main {
+    width: 340px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Password display */
+.head {
+    background: #f1f3f6;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    word-break: break-all;
+}
+
+#pass {
+    font-size: 18px;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+/* Range */
+#range {
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#rangeVal {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin: 10px 0 15px;
+}
+
+/* Options */
+#select {
+    margin-bottom: 20px;
+}
+
+#select label {
+    margin-left: 8px;
+    font-size: 15px;
+    color: #444;
+}
+
+#select input[type="checkbox"] {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+#select br {
+    margin-bottom: 8px;
+}
+
+/* Button */
+#generate {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#generate:hover {
+    background: #5a67d8;
+    transform: translateY(-1px);
+}
